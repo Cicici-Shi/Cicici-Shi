@@ -1,6 +1,6 @@
 ### Hi, I’m Cici 👋
 
-I’m Cici, a Master of Computing student at the National University of Singapore (NUS). [page:1]
+I’m Cici, a Master of Computing student at the National University of Singapore (NUS).
 
 At NUS, through courses in artificial intelligence and related machine learning/LLM projects, I’ve been using Python extensively to implement and experiment with ML models, integrate LLM APIs, and build small end‑to‑end AI applications. This has given me solid confidence working on Python backends, including speech‑to‑text integration, LLM‑based translation, and general pipeline orchestration.
 
