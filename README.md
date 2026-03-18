@@ -18,4 +18,4 @@ Python · JavaScript/TypeScript · Java · React/Vue/Next.js · Spring Boot · L
 
 I'm genuinely curious about how people use AI in everyday life, and I bring those observations back into what I design and build.
 
-Always happy to connect, feel free to reach out! 🚀
+Always happy to connect, feel free to reach out! 👾
